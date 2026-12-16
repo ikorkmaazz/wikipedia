@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İçerikler - Wikipedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="images/logo.jpg" alt="Site Logosu" class="brand-logo" style="max-width: 100px; height: auto;">
+                <span class="brand-title">Wikipedia</span>
+            </a>
+
+            <nav aria-label="Ana Menü" class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="icerik.html">İçerikler</a></li>
+                    <li><a href="one-cikanlar.html">Öne çıkanlar</a></li>
+                    <li><a href="makale1.html">Makale 1</a></li>
+                    <li><a href="makale2.html">Makale 2</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                </ul>
+            </nav>
+
+            <form class="search-box" action="search.html" method="get">
+                <label for="search-input" class="sr-only">Arama</label>
+                <input type="text" id="search-input" name="query" placeholder="Aramak istediğiniz konuyu girin...">
+                <button type="submit">Ara</button>
+            </form>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <section class="hero-box" aria-labelledby="icerikler-baslik">
+            <div>
+                <h1 id="icerikler-baslik">İçerikler</h1>
+                <p>Sitedeki makalelere ve öne çıkan konulara kategori başlıkları üzerinden ulaşabilirsiniz.</p>
+            </div>
+        </section>
+
+        <div class="content-grid">
+            <section class="main-column" aria-label="Kategoriler">
+                <article class="wiki-card">
+                    <header class="card-header">
+                        <h2 id="bilim-teknoloji">Bilim ve Teknoloji</h2>
+                    </header>
+                    <div class="card-body">
+                        <ul class="fact-list">
+                            <li><a href="makale1.html" class="text-link">Nikola Tesla</a> — Alternatif akım, indüksiyon motoru ve laboratuvar çalışmaları.</li>
+                            <li><a href="makale1.html#icatlari" class="text-link">İcatları ve Alternatif Akım</a> — Makale içindeki icatlar bölümü.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="wiki-card">
+                    <header class="card-header">
+                        <h2 id="tarih-konulari">Tarih ve Öne Çıkan Maddeler</h2>
+                    </header>
+                    <div class="card-body">
+                        <ul class="fact-list">
+                            <li><a href="makale2.html" class="text-link">Ridley Scott</a> — İngiliz film yönetmeni ve yapımcısıdır.</li>
+                            <li><a href="makale2.html" class="text-link">Makale 2</a> — Makale içindeki filmografi bölümü.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="wiki-card">
+                    <header class="card-header">
+                        <h2 id="proje-bilgisi">Proje Hakkında</h2>
+                    </header>
+                    <div class="card-body">
+                        <ul class="fact-list">
+                            <li><a href="hakkimizda.html" class="text-link">Hakkımızda</a> — Grup üyeleri, proje amacı ve iletişim bilgileri.</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+
+            <aside class="side-column" aria-label="Yan Menü">
+                <article class="wiki-card">
+                    <header class="card-header">
+                        <h2>Sayfalar</h2>
+                    </header>
+                    <div class="card-body">
+                        <ul class="side-list">
+                            <li><a href="index.html">Ana Sayfa</a></li>
+                            <li><a href="icerik.html">İçerikler</a></li>
+                            <li><a href="one-cikanlar.html">Öne çıkanlar</a></li>
+                            <li><a href="makale1.html">Makale 1</a></li>
+                            <li><a href="makale2.html">Makale 2</a></li>
+                            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                        </ul>
+                    </div>
+                </article>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2024 Wikipedia. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+</body>
+</html>
