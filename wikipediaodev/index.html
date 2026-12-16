@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand">
+                <img src="images/logo.jpg" alt="Site Logosu" class="brand-logo" style="max-width: 100px; height: auto;">
+                <span class="brand-title">Wikipedia</span>
+            </a>
+
+            <nav aria-label="Ana Menü" class="main-navigation">
+                <ul class="navigation-list">
+                    <li><a href="index.html" class="text-link">Ana Sayfa</a></li>
+                    <li><a href="icerik.html">İçerikler</a></li>
+                    <li><a href="one-cikanlar.html">Öne çıkanlar</a></li>
+                    <li><a href="makale1.html">Makale 1</a></li>
+                    <li><a href="makale2.html">Makale 2</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                </ul>
+            </nav>
+
+            <form class="search-form" action="search.html" method="get">
+                <label for="search-input" class="sr-only">Arama</label>
+                <input type="text" id="search-input" name="query" placeholder="Aramak istediğiniz konuyu girin...">
+                <button type="submit">Ara</button>
+            </form>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="hero-box" aria-labelledby="hosgeldiniz-baslik">
+            <div>
+                <h1 id="hosgeldiniz-baslik">Wikipedia'ya Hoş Geldiniz</h1>
+                <p>Herkesin katkıda bulunabildiği özgür ansiklopedi</p>
+            </div>
+        </section>
+
+        <div class="content-grid">
+            <section class="main-column" aria-label="Haftanın Seçkin Maddesi">
+                <article class="wiki-card">
+                    <header class="card-header">
+                        <h2>Haftanın Seçkin Maddesi</h2>
+                    </header>
+                    <div class="card-body">
+                        <img src="images/ankara.jpg" alt="Öne Çıkan Makale" class=" article-thumb" style="max-width: 150px; height: auto;">
+                        <p>Ankara Muharebesi, farklı kaynaklara göre 20 veya 28 Temmuz 1402'de Ankara'nın kuzeydoğusundaki Çubuk Ovası'nda, Osmanlı Devleti ile Timurlular arasında gerçekleşen muharebedir. Timurluların kesin zaferiyle sonuçlanan muharebe sonrasında, Osmanlı Padişahı I. Bayezid Tirmurlulara esir düşmüş ve devlet, Fetret Devri olarak bilinen 11 yıllık hükümdarsız bir döneme girmiştir. I. Murad'ın yerine 1389'da Osmanlı padişahı olan I. Bayezid ilk olarak ayaklanan Anadolu beyliklerini egemenliği altına aldı. 1391 yılında Konstantinopolis'i kuşattı. 1396'da Niğbolu Muharebesi'nde Batı Avrupa'dan şövalyelerin oluşturduğu Haçlı ordusunu yenilgiye uğrattı. 1397 sonbaharında Karamanlılara karşı Akçay Muharebesi'ni kazandı. I. Bayezid 1399'da Malatya'yı Memlûklerden aldı. 1370 yılında Timur'un başına geçtiği Türk-Moğol devleti Timurlular ise Mâverâünnehir'de dağınık hâldeki Türk ve Moğol boylarını birleştirdi.</p>
+                        <a href="https://tr.wikipedia.org/wiki/Ankara_Muharebesi" class="text-link">Devamını oku</a>
+                    </div>
+                </article>
+
+                <article class="wiki-card">
+                    <header class="card-header">
+                        <h2>Biliyor Muydunuz?</h2>
+                    </header>
+                    <div class="card-body">
+                        <ul class="fact-list">
+                            <li>Bergen filmi, Türkiye'de 100 milyon hasılatı geçen ilk filmdir.</li>
+                            <li>İlk defa düzenlenen Eurovision Şarkı Yarışması'nda, İsviçre adına yarışan Lys Assia, seslendirdiği "Refrain" isimli şarkıyla yarışmanın ilk kazananı olmuştur.</li>
+                            <li>Türkiye'de nükleer çalışmalar, nükleer teknolojiye sahip olmayan pek çok Avrupa ülkesiyle eş zamanlı olarak 1. Cenevre Konferansı'ndan hemen sonra 1955 yılında başlatılmıştır.</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2024 Wikipedia. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+</body>
+</html>
